@@ -1,0 +1,1008 @@
+*,::before,::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*#####################################For Dextop Mode###########################################*/
+html{
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+.main{
+   /* border: 2px solid red;*/
+   /* height:100vh;*/
+   /* overflow-y: scroll;*/
+   
+}
+/*#####################################Navigation bar###########################################*/
+
+.nav{
+   /* border: 2px solid green;*/
+    background: rgba(255, 255, 255, 0.993);
+    box-shadow: 10px 10px 10px 0px #aaa;
+    position: fixed;
+    width: 100%;
+    left: 0;
+    right: 0;
+    z-index: 9999;
+    top: 0px;
+}
+.navbar-container input[type=checkbox],.navbar-container .hamberger-lines{
+    display: none;
+}
+.navbar-container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 7.5rem;
+}
+.navbar-container h1,.navbar-items,.cart{
+    /*border: 2px solid orange;*/
+    
+}
+.navbar-container h1{
+    font-size: 5rem;
+    color: gold;
+    cursor: pointer;
+    font-style: italic;
+    font-weight: 800;
+    
+}
+.navbar-items{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width:50rem ;
+    list-style: none;
+}
+.navbar-items a{
+    font-size: 2rem;
+    text-decoration: none;
+    color: #aaa;
+    font-weight: 500;
+    transition: all 0.3s ease-in-out;
+}
+.cart{
+    font-size: 2rem;
+    width: 15rem;
+    
+}
+.cart i{
+    margin: 0.5em;
+    transition: all 0.3s ease-in-out;
+}
+/*#####################################Hover Effect for Nav###########################################*/
+.navbar-items a:hover{
+    color: gold;
+    border-bottom: 4px solid gold;
+
+}
+.cart i:hover{
+    color: gold;
+
+}
+/*##################################### About styling ###########################################*/
+.about{
+   /* border: 2px solid red;*/
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 10rem;
+    background: white;
+   
+}
+.about div{
+   /* border: 2px solid green;*/
+    width: 50%;
+    /*height: 70vh;*/
+   
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 500px;
+}
+.about-text{
+    padding: 4em;
+    align-self: center;
+   
+}
+.about-text h1{
+    font-size: 4rem;
+    text-transform: capitalize;
+    max-width: 30rem;
+}
+
+.about-text h1 span{
+    
+    font-style: italic;
+    color: gold;
+    font-weight: bolder;
+    font-size: 5rem;
+}
+.about-text p{
+    font-size: 2rem;
+    text-align: justify;
+    margin-top: 3em;
+    margin-bottom: 3em;
+}
+.about-text button{
+    background: gold;
+    border: none;
+    outline: none;
+    padding: 1.1em;
+    text-align: center;
+   
+    transition: transform 0.2s ease-in-out 0.2s;
+    
+}
+.about-text a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+.about-text button:hover i{
+   
+ transform: translateX(8px);
+ 
+  
+}
+.about-image {
+    height: 70vh;
+}
+
+.about-image img{
+    width: 100%;
+    height: 100%;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 500px;
+    display: block;
+   /* object-fit: cover;
+    object-position: center;*/
+    padding: 2em;
+    
+
+}
+
+
+.about-content2 .about-text{
+    order: 2;
+    
+}
+.about-content2 .about-image{
+    order: 1;
+}
+/*########################################################## Our Menu Styling######################################*/
+.menu-item-section{
+   /* border: 2px solid green;*/
+    padding-left: 1.5em;
+    padding-right: 1.5em;
+    background: #aaaaaa1c;
+}
+.menu-item-section h1{
+    /*border: 2px solid orange;*/
+    text-align: center;
+    font-size: 7rem;
+    text-transform: capitalize;
+    font-style: italic;
+    font-weight: 800;
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
+  
+}
+.menu-item-section span{
+    color: gold;
+  
+   
+}
+/*.menu-item-section h1 span::after{
+    content: '';
+    height: 10px;
+    background: gold;
+    width: 100%;
+    height: 2px;
+    position: relative;
+    display: block;
+    
+}*/
+.our-menu-container{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 1.5em;
+    
+   
+}
+.our-menu-container .menu-item-container{
+    width: 23%;
+    height: 700px;
+   /* border: 2px solid greenyellow;*/
+    margin: 1.5em;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 400px;
+   padding: 1em;
+   background: white;
+   box-shadow: 0px 0px 5px 5px #aaa;
+
+   
+    
+   
+
+}
+
+.menu-item-container .menu-item-image,.menu-item-text{
+  /*  border: 2px solid orange;*/
+    height: 50%;
+    
+}
+.menu-item-image{
+    position: relative;
+    
+}
+.menu-item-image img{
+   flex-grow: 1;
+   flex-shrink: 1;
+   flex-basis: 400px;
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+   object-position: center;
+   transition: transform 0.2s ease-in-out 0.2s;
+   display: block;
+
+}
+.menu-item-text{
+    padding: 0.3em;
+    text-align: center;
+    font-size: 2rem;
+    
+   
+    
+}
+.menu-item-text h3,.menu-item-text p{
+    /*border: 2px solid olivedrab;*/
+    padding: 0.3em;
+    
+}
+.menu-item-price{
+    display: inline-block;
+   /* border: 2px solid red;*/
+    margin-top: 0.3em;
+    /*padding: 0.3em;*/
+}
+.menu-item-rating i{
+    display: inline-block;
+    margin-top: 0.4em;
+
+}
+.menu-item-button{
+    margin-top: 0.4em;
+    padding: 0.3em;
+    width: 90%;
+   
+    outline: none;
+    border: none;
+    font-size: 1.8rem;
+    background: black;
+    margin-bottom: 1em;
+}
+.menu-item-button a{
+    text-decoration: none;
+    color: white;
+}
+/*########################################### Menu item Container Overlay Effect##########################################*/
+.menu-item-image::after{
+    content: "hello";
+    background: rgba(0, 0, 0, 0.555);
+    position: absolute;
+    display: block;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    z-index: 1;
+    transition: all 0.2s ease-in-out;
+}
+
+.menu-item-image i{
+    display: block;
+   /* border: 2px solid greenyellow;*/
+    position: absolute;
+    top: 10%;
+    right: -10%;
+    font-size: 2.5rem;
+    opacity: 0;
+    z-index: 2;
+    transition: all 0.2s ease-in-out;
+}
+
+.menu-item-image:hover::after{
+    opacity: 1;
+    transform: scale(1.05);
+   
+}
+.menu-item-image:hover i{
+    opacity: 1;
+    right: 5%;
+   
+    color: rgba(255, 217, 0, 0.76);
+    text-shadow: 0px 0px 6px  rgba(0, 0, 0, 0.979);
+   
+
+}
+.menu-item-image:hover img{
+    transform: scale(1.05) ;
+}
+/*############################################################################ Our Gallery ##############################################*/
+.gallery{
+   /* border: 2px solid green;*/
+    padding-left: 3em;
+    padding-right: 3em;
+}
+.gallery h1{
+   /* border: 2px solid orchid;*/
+    text-align: center;
+    font-size: 6rem;
+    text-transform: capitalize;
+    padding: 0.1em;
+}
+.gallery h1 span{
+    color: gold;
+    font-style: italic;
+    font-weight: 800;
+   /* outline: 2px solid gold;*/
+}
+.gallery-container{
+   /* border: 2px solid greenyellow;*/
+    display: flex;
+    flex-wrap: wrap;
+    padding: 1em;
+
+}
+.gallery-container .gallery-image{
+   /* border: 2px solid orange;*/
+    width: 32.333%;
+    height: 400px;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 500px;
+    margin: 1em;
+    position: relative;
+    
+}
+.gallery-container .gallery-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+
+}
+.gallery-text{
+    width: 100%;
+    position: absolute;
+   /* border: 2px solid red;*/
+   top: 20%;
+   left: 0;
+    font-size: 2rem;
+    text-align: center;
+    z-index: 2;
+    opacity: 0;
+    transition: all 0.2s ease-in-out 0.2s;
+   /* transform: scaleY(0);
+    transform-origin: 100% 100%;*/
+   
+   
+}
+.gallery-text h3{
+    color: gold;
+    text-transform: capitalize;
+   /* border: 2px solid greenyellow;*/
+    font-size: 3.8rem;
+    margin-bottom: 1em;
+
+}
+.gallery-text p{
+    margin-bottom: 1em;
+    color: white;
+    font-size: 2.3rem;
+
+}
+.gallery-text button{
+    border: none;
+    background: gold;
+   text-align: center;
+    outline: none;
+    width: 14rem;
+    font-size: 2rem;
+    padding: 0.2em;
+    margin-bottom: 1em;
+
+}
+.gallery-text button a{
+    text-decoration: none;
+    color: white;
+}
+/*################################################ Our Gallery Overlay##########################################################*/
+.gallery-image::after{
+    content: "hello";
+    background: rgba(0, 0, 0, 0.644);
+    position: absolute;
+    display: block;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    opacity: 0;
+    transform: scaleY(0);
+
+   transform-origin:100% 100% ;
+   transition: transform 0.2s ease-in-out 0.2s;
+    
+}
+.gallery-image:hover .gallery-text{
+    opacity: 1;
+    top: 10%;
+}
+.gallery-image:hover::after{
+    opacity: 1;
+    transform: scale(1);
+}
+/*############################################################# Testimonial Styling#################################################*/
+.testimonial{
+   /* border: 2px solid green;*/
+    padding-top: 5em;
+    padding-left: 2em;
+    padding-right: 2em;
+    background: #aaaaaa28;
+    margin-bottom: 5em;
+    padding-bottom: 4em;
+}
+.testimonial h1{
+    /*border: 2px solid greenyellow;*/
+    text-align: center;
+    font-size: 6rem;
+    font-weight: 800;
+   margin-bottom: 3em;
+    
+
+}
+.testimonial h1 span{
+    color: gold;
+    font-style: italic;
+
+}
+.testimonial .testimonial-container{
+   display: flex;
+   flex-wrap: wrap;
+  /* border: 2px solid plum;*/
+   margin-bottom: 5em;
+   padding-top: 2em;
+   padding-bottom: 2em;
+  
+ 
+}
+.testimonial-container .testimonial-container-content{
+    width: 23%;
+    height: 600px;
+    /*border: 2px solid orange;*/
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 400px;
+    margin: 0.8em;
+    position: relative;
+    box-shadow: 0px 0px 2px 5px rgba(0, 0, 0, 0.137);
+    background: white;
+    
+   
+}
+.testimonial-container-content .testimonial-image,.testimonial-container-content .testimonial-text{
+   /* border: 2px solid green;*/
+   /* height: 50%;*/
+    text-align: center;
+    padding: 0.5em;
+}
+.testimonial-image{
+    z-index: 1;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    height: 50%;
+    transition: transform 0.2s ease-in-out 0.2s;
+   
+}
+.testimonial-image img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto;
+    object-fit: cover;
+    object-position: top;
+    margin-bottom: 0.5em;
+    transition:  transform 0.2s ease-in-out 0.2s;
+    box-shadow: 0px 0px 5px 5px rgba(0, 0, 0, 0.582);
+
+}
+.testimonial-image h3{
+    font-size: 2.5rem;
+   /* border: 2px solid red;*/
+    padding: 0.2em;
+    margin-bottom: 0.3em;
+
+}
+.testimonial-image .testimonial-rating,.testimonial-image .testimonial-connect{
+    font-size: 2rem;
+    padding: 0.2em;
+   /* border: 2px solid red;*/
+}
+ .testimonial-image .testimonial-connect{
+    opacity: 0;
+    transition: all 0.2s ease-in-out 0.2s;
+ }
+.testimonial-container-content .testimonial-text{
+    font-size: 2rem;
+    z-index: 5;
+    position: absolute;
+    background: white;
+    bottom: 0;
+    left: 0;
+    height: 50%;
+    transition: transform 0.2s ease-in-out.2s;
+}
+.testimonial-container-content:hover .testimonial-image .testimonial-translate {
+   transform: translateY(-20%);
+}
+.testimonial-container-content:hover .testimonial-text{
+    transform: translateY(-10%);
+
+}
+.testimonial-container-content:hover .testimonial-image img{
+    transform: translateY(-20%);
+}
+.testimonial-container-content .testimonial-text p{
+    transition: all 0.2s ease-in-out 0.2s;
+}
+.testimonial-container-content:hover .testimonial-text p{
+    margin-top: 0.4em;
+}
+.testimonial-translate{
+   /* border: 2px solid purple;*/
+    transition: transform 0.2s ease-in-out 0.2s;
+   
+}
+.testimonial-container-content:hover .testimonial-image .testimonial-connect{
+    opacity: 1;
+    
+}
+/*############################################OrderNow Styling#########################################*/
+.order-now{
+   /* border: 2px solid red;*/
+    padding-top: 10em;
+   
+    
+    /*background: url(Order-now-background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;*/
+    
+
+}
+.order-now h1{
+    text-align: center;
+  /*  border: 2px solid green;*/
+    font-size: 6rem;
+    text-transform: capitalize;
+    padding: 0.5em;
+}
+.order-now h1 span{
+    color: gold;
+    font-style: italic;
+   
+}
+.order-now-container{
+   /* border: 2px solid purple;*/
+    display: flex;
+    flex-wrap: wrap;
+    padding: 2em;
+}
+.order-now-container .order-now-image,.order-now-form{
+    width: 50%;
+   /* border: 2px solid orange;*/
+    /*height: 70vh;*/
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 600px;
+   
+}
+.order-now-container .order-now-image img{
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    
+}
+.order-now-form{
+  
+   align-self: center;
+    
+    
+
+
+}
+.order-now-form form{
+    display: flex;
+  /*  border: 2px solid greenyellow;*/
+    flex-wrap: wrap;
+   
+    
+   
+   
+    
+    
+}
+.order-now-form form div{
+  /*  border: 2px solid green;*/
+    margin:2em ;
+    width: 50rem;
+    height: 25rem;
+    padding:1.3em;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 300px;
+}
+.order-now-form form label{
+    font-size: 2rem;
+}
+.order-now-form input{
+    display: block;
+    width: 100%;
+    margin-bottom: 1.5em;
+    height: 3.5rem;
+    font-size: 1.5rem;
+
+}
+.order-now-form button{
+    margin-left:1.3em;
+    outline: none;
+    border: none;
+    background: gold;
+    padding: 0.8em;
+    text-align: center;
+    width: 12rem;
+   
+
+}
+.order-now-form button a{
+    text-decoration: none;
+    font-size: 1.8rem;
+    color: white;
+}
+/*################################################################### Our Team Styling############################################*/
+.our-team{
+   /* border: 2px solid green;*/
+   /* height: 90vh;*/
+    padding-top:3em;
+    background: #aaaaaa21;
+    
+}
+.our-team h1{
+    font-size: 6rem;
+    text-align: center;
+    /*border: 2px solid greenyellow;*/
+    padding: 0.3em;
+    margin-bottom: 3em;
+    font-weight: 800;
+}
+.our-team h1 span{
+    color: gold;
+    font-style: italic;
+}
+
+
+.team-container{
+   /* border: 2px solid red;*/
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding-top: 5em;
+    padding-bottom: 5em;
+    margin-bottom: 8em;
+    
+    
+    
+}
+.team-container-content{
+  /*  border: 2px solid purple;*/
+    height: 400px;
+    width: 23%;
+    text-align: center;
+    border-radius: 50%;
+    transition: all 0.2s ease-in-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin-top: 2em;
+    background: rgba(255, 255, 255, 0.281);
+    box-shadow: 0px 0px 5px 5px #aaaaaa60;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 400px;
+    margin-left:1.5em ;
+    margin-right: 1.5em;
+    margin-bottom: 2em;
+    
+}
+.our-team-text{
+  /*  border: 2px solid greenyellow;*/
+   opacity: 0;
+    position: absolute;
+    z-index: 1;
+    width: 80%;
+    transition:all 0.2s ease-in-out 0.2s ;
+}
+.our-team-text h3{
+    font-size: 3rem;
+    color: gold;
+   
+   /* border: 2px solid purple;*/
+    padding: 0.2em;
+}
+.our-team-text p{
+    font-size:2rem ;
+}
+.our-team-text .team-connect i{
+    font-size: 2rem;
+    margin: 0.3em;
+    padding: 0.2em;
+    
+}
+.our-team-text .team-connect i:hover{
+    color: gold;
+}
+.team-container-content:hover{
+    width: 23%;
+    border-radius:20px ;
+   
+
+}
+.our-team-image{
+  /*  width:200px ;
+    height: 200px;*/
+    width: 80%;
+    height: 80%;
+  /*  border: 2px solid red;*/
+    z-index: 2;
+    position: absolute;
+    border-radius: 50%;
+     transition:all 0.2s ease-in-out 0.2s ;
+     box-shadow: 0px 0px 5px 5px rgba(0, 0, 0, 0.219);
+     
+   
+}
+.our-team-image img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    transition:all 0.2s ease-in-out 0.2s ;
+   /* object-fit: cover;
+     object-position: top;*/
+    
+}
+.team-container-content:hover img{
+    border-radius: 20px;
+}
+.team-container-content:hover .our-team-image{
+    border-radius: 20px;
+    transform: translateY(-80%);
+    width:60% ;
+    height: 60%;
+}
+.team-container-content:hover .our-team-text{
+    transform: translateY(20%);
+    opacity: 1;
+    width: 90%;
+}
+/*#################################### Footer Styling######################################*/
+.footer{
+   /* border: 2px solid green;*/
+    background-color: #aaaaaa3d;
+}
+.footer-container{
+    /*border: 2px solid purple;*/
+    display: flex;
+    flex-wrap: wrap;
+    
+    
+
+}
+.footer-container-content{
+    width: 18%;
+    height: 300px;
+    /*border: 2px solid greenyellow;*/
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 300px;
+    margin: 1em;
+    text-align: center;
+    
+   
+}
+.text-transform{
+    text-transform: capitalize;
+}
+.footer-container-content h1{
+    font-size: 3rem;
+  /*  border: 2px solid orange;*/
+    padding: 0.3em;
+    text-transform: capitalize;
+}
+.footer-container-content ul{
+    list-style: none;
+    font-size: 2rem;
+    padding: 0.2em;
+}
+.footer-container-content ul li{
+    margin-top: 0.5em;
+    font-weight: 500;
+    
+
+}
+.footer-container-content ul li a{
+    text-decoration: none;
+    color: black;
+}
+.footer-connect{
+    font-size: 2rem;
+    margin: 1em;
+}
+.footer-connect i{
+    margin: 0.3em;
+}
+.footer-base{
+  /*  border: 2px solid purple;*/
+    font-size: 2rem; 
+    text-align: center;
+    padding: 0.3em;
+}
+/*########################################## scrollbar Styling##########################*/
+::-webkit-scrollbar{
+    width:1.5rem;
+    background: white;
+    
+}
+::-webkit-scrollbar-track{
+    width: 1.5rem;
+    box-shadow: inset 0px 0px 5px 5px rgba(0, 0, 0, 0.247);
+}
+::-webkit-scrollbar-thumb{
+    background: rgba(255, 217, 0, 0.733);
+    border-radius: 10px;
+}
+/*##############################################################Media Queries############################################*/
+@media only screen and (max-width: 768px){
+   .testimonial-container .testimonial-container-content{
+        flex-direction: column;
+        margin-top: 10em;
+        
+    }
+   /*###################################### Hamberger ###############################################*/
+   .team-container-content{
+        margin-top: 4em;
+        margin-bottom: 10em;
+    }
+
+   /*##############################Hamberger################################*/
+   .navbar-container{
+    display: block;
+    position: relative;
+     height: 70px;
+   }
+   .navbar-items{
+    display: block;
+   }
+   
+   .navbar-container input[type='checkbox']{
+    display: block;
+   }
+   .navbar-container .hamberger-lines{
+    display: block;
+   }
+   .navbar-container input[type='checkbox']:checked~ .navbar-items{
+    transform: translate(0%);
+   }
+   .navbar-container input[type='checkbox']{
+    width: 45px;
+    height: 32px;
+    position: absolute;
+    top: 20px;
+    left: 15px;
+    opacity: 0;
+    z-index: 2;
+   }
+   .navbar-container .hamberger-lines{
+    /*background: greenyellow;*/
+    width: 38px;
+    height: 32px;
+   /* border: 2px solid green;*/
+    position: absolute;
+    top: 20px;
+    left: 15px;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+
+   }
+   .navbar-container .hamberger-lines .line{
+    background: black;
+    height: 4px ;
+    width: 100%;
+    border-radius: 10px;
+   
+
+   }
+   .navbar-items{
+    position: absolute;
+    background: white;
+    width: 350px;
+   /* border: 2px solid red;*/
+    margin-top: -60px;
+    padding-top: 90px;
+    padding-left: 15px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+   align-items: flex-start ;
+   transform: translate(-100%);
+   transition: transform 0.2s ease-in-out 0.2s;
+   
+   }
+   .navbar-container .hamberger-lines .line1{
+    transform-origin: 0% 0%;
+    transition: transform 0.2s ease-in-out 0.2s;
+
+   }
+   .navbar-container .hamberger-lines .line2{
+    transition: transform 0.2s ease-in-out 0.2s;
+
+   }
+   .navbar-container .hamberger-lines .line3{
+    transform-origin: 0% 100%;
+    transition: transform 0.2s ease-in-out 0.2s;
+
+   }
+   .navbar-container input[type='checkbox']:checked ~ .hamberger-lines .line1{
+    transform: rotate(45deg);
+   }
+   .navbar-container input[type='checkbox']:checked ~ .hamberger-lines .line2{
+    transform: scale(0);
+   }
+   .navbar-container input[type='checkbox']:checked ~ .hamberger-lines .line3{
+    transform: rotate(-45deg);
+   }
+   .cart{
+    position: absolute;
+    top: 15px;
+    left: 8rem;
+   }
+   .cart i{
+    font-size: 1.8rem;
+   }
+   .navbar-container h1{
+    top: 15px;
+    position: absolute;
+    right: 20px;
+    z-index: 2;
+    font-size: 3.5rem;
+   
+
+}
+ 
+}
